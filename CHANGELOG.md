@@ -1,5 +1,12 @@
 # Jurnal de modificări — NumeroLogIA
 
+## 2.1.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” deasupra formularului (9 limbi: cele 8 + catalană), cu nivelul de dovezi 0 (tradiție / valoare culturală, ca în catalogul hubului). Spune ce acoperă aplicația (numerologie, BaZi, bioritm, sinteză IA opțională), ce nu este (predicție, sfat; textele IA pot fi greșite) și ce știm din dovezi: nicio validare științifică, bioritmul nu are valoare predictivă în sintezele de literatură (Hines, 1998), sistemele numerologice diferă între ele, impresia de potrivire se explică prin efectul Barnum (Forer, 1949).
+- Test nou `tests/antet.test.mjs` (9 limbi, titluri, nivel, fără rețea). Calculele nu s-au schimbat.
+
+Nu implementat / de reținut: textele noi în fr/it/es/pt/ca/de/hu sunt traduceri asistate de AI, neverificate de vorbitori nativi; citarea Hines (1998) nu a fost verificată față de sursa primară în acest mediu (fără acces la bibliografie) și rămâne de confirmat de autor.
+
 ## 2.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
