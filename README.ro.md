@@ -102,9 +102,9 @@ fff-kit 1.1.4: ținte tactile și text minim.
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
-License: MIT (see the LICENSE file). Contact: alexio@trom.tf
+License: Apache-2.0 (see the LICENSE file). Contact: alexio@trom.tf
 
 Aceeași declarație apare în antetul HTML și în subsolul aplicației (RO + EN). Textul licenței se află în fișierul LICENSE.
 
@@ -118,6 +118,6 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## Rezumat
 
-NumeroLogIA este un instrument de numerologie într-un singur fișier (sisteme pitagoreic și caldeean, numere-maestru, cicluri, grila nașterii, calculator de nume, compatibilitate, BaZi, bioritm) în 9 limbi, cu portrete salvate în localStorage. O filă AI opțională comunică doar cu un punct final configurat de tine (implicit: Ollama local la localhost:11434); cu un punct final la distanță, datele introduse ar fi trimise acolo. Fără telemetrie sau resurse terțe. Licență: MIT (vezi fișierul LICENSE) (contact: alexio@trom.tf).
+NumeroLogIA este un instrument de numerologie într-un singur fișier (sisteme pitagoreic și caldeean, numere-maestru, cicluri, grila nașterii, calculator de nume, compatibilitate, BaZi, bioritm) în 9 limbi, cu portrete salvate în localStorage. O filă AI opțională comunică doar cu un punct final configurat de tine (implicit: Ollama local la localhost:11434); cu un punct final la distanță, datele introduse ar fi trimise acolo. Fără telemetrie sau resurse terțe. Licență: Apache-2.0 (vezi fișierul LICENSE) (contact: alexio@trom.tf).
 
 Runda 3 (2026-10-11): declarație explicită de licență nedeclarată (antet, subsol, README); adăugat CSP; tema esoterică și stocarea cheii API rămân decizii ale autorului.

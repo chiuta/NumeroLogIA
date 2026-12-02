@@ -90,9 +90,9 @@ fff-kit 1.1.4: objetivos táctiles y tamaño mínimo de texto.
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
-Licencia: MIT (véase el archivo LICENSE). Contacto: alexio@trom.tf
+Licencia: Apache-2.0 (véase el archivo LICENSE). Contacto: alexio@trom.tf
 
 La misma declaración aparece en la cabecera HTML y en el pie de página de la aplicación (RO + EN). El texto de la licencia está en el archivo LICENSE.
 
@@ -106,6 +106,6 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumen
 
-NumeroLogIA es una herramienta de numerología en un solo archivo (sistemas pitagórico y caldeo, números maestros, ciclos, cuadrícula de nacimiento, calculadora de nombres, compatibilidad, BaZi, biorritmo) en 9 idiomas, con retratos guardados en localStorage. Una pestaña de IA opcional se comunica solo con un punto final que tú configuras (por defecto: Ollama local en localhost:11434); con un punto final remoto tus datos se enviarían allí. Sin telemetría ni recursos de terceros. Licencia: MIT (véase el archivo LICENSE) (contacto: alexio@trom.tf).
+NumeroLogIA es una herramienta de numerología en un solo archivo (sistemas pitagórico y caldeo, números maestros, ciclos, cuadrícula de nacimiento, calculadora de nombres, compatibilidad, BaZi, biorritmo) en 9 idiomas, con retratos guardados en localStorage. Una pestaña de IA opcional se comunica solo con un punto final que tú configuras (por defecto: Ollama local en localhost:11434); con un punto final remoto tus datos se enviarían allí. Sin telemetría ni recursos de terceros. Licencia: Apache-2.0 (véase el archivo LICENSE) (contacto: alexio@trom.tf).
 
 Ronda 3 (2026-10-11): añadida una declaración de licencia explícita (antes no declarada) (cabecera, pie de página, README); añadida la CSP; el tema esotérico y el almacenamiento de la clave API siguen siendo decisiones del autor.

@@ -90,9 +90,9 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto.
 
 ## Licença
 
-MIT — veja o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 — veja o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
-Licença: MIT (veja o ficheiro LICENSE). Contacto: alexio@trom.tf
+Licença: Apache-2.0 (veja o ficheiro LICENSE). Contacto: alexio@trom.tf
 
 A mesma declaração aparece no cabeçalho HTML e no rodapé da aplicação (RO + EN). O texto da licença encontra-se no ficheiro LICENSE.
 
@@ -105,6 +105,6 @@ Auditoria: 2026-10-10 — verificado com Playwright e axe-core (todos os separad
 Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumo
-O NumeroLogIA é uma ferramenta de numerologia de ficheiro único (sistemas pitagórico e caldaico, números mestres, ciclos, grelha de nascimento, calculadora de nomes, compatibilidade, BaZi, biorritmo) em 9 línguas, com retratos guardados em localStorage. Um separador de IA opcional comunica apenas com um ponto de acesso que você configura (por predefinição: Ollama local em localhost:11434); com um ponto de acesso remoto, os seus dados seriam enviados para lá. Sem telemetria nem recursos de terceiros. Licença: MIT (veja o ficheiro LICENSE) (contacto: alexio@trom.tf).
+O NumeroLogIA é uma ferramenta de numerologia de ficheiro único (sistemas pitagórico e caldaico, números mestres, ciclos, grelha de nascimento, calculadora de nomes, compatibilidade, BaZi, biorritmo) em 9 línguas, com retratos guardados em localStorage. Um separador de IA opcional comunica apenas com um ponto de acesso que você configura (por predefinição: Ollama local em localhost:11434); com um ponto de acesso remoto, os seus dados seriam enviados para lá. Sem telemetria nem recursos de terceiros. Licença: Apache-2.0 (veja o ficheiro LICENSE) (contacto: alexio@trom.tf).
 
 Ronda 3 (2026-10-11): acrescentada uma declaração de licença explícita (antes não declarada) (cabeçalho, rodapé, README); acrescentada a CSP; o tema esotérico e o armazenamento da chave API continuam a ser decisões do autor.
