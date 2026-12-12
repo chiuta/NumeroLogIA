@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "numerologia",
   "name": "NumeroLogIA — Numerologie + IA",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
+  "version": "2.1.5",
+  "updated": "2026-12-13",
   "description": "Numerologie pitagoreică și chaldeană, cu analiză a ciclurilor, compatibilitate și un oracol IA opțional care rulează pe modelul tău local.",
   "egress": [
     {
@@ -32,8 +32,8 @@
     "numerologia.pref.",
     "numerologia.saved_v1"
   ],
-  "sizeBytes": 1055670,
-  "sha256": "76a805e9bedc8439652383496a6c078a4be70645861bcd6c8d83459b55a6feac",
+  "sizeBytes": 1057318,
+  "sha256": "ec741cffd2dd7480a417a537d0d2bda85fc1c189d255f1a02370a7caf327c727",
   "csp": {
     "present": true,
     "directives": {

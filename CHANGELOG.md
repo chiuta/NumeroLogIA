@@ -1,5 +1,10 @@
 # Jurnal de modificări — NumeroLogIA
 
+## 2.1.5 — 2026-12-13
+
+- Reparat: scriptul principal era blocat de politica de securitate a paginii (hash rămas în urmă după relicențiere), deci aplicația nu pornea.
+- SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml.
+
 ## 2.1.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
