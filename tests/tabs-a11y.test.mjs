@@ -1,0 +1,22 @@
+// Navigare cu tastatura + aria-current pe file. Rulare: node tests/tabs-a11y.test.mjs
+import {createRequire} from 'module'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+const require = createRequire(process.env.PW_ROOT || import.meta.url); const {chromium} = require('playwright');
+const FILE = 'file://' + path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'index.html');
+let ok = 0, bad = 0; const t = (n, c, x) => { if (c) { ok++; console.log('  ok  ', n); } else { bad++; console.log('  FAIL', n, x ?? ''); } };
+const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
+const ctx = await b.newContext({viewport: {width: 1100, height: 800}}); await ctx.route(/^https?:/, r => r.abort());
+const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto(FILE); await p.waitForTimeout(800);
+const cur = () => p.evaluate(() => [...document.querySelectorAll('#tabs button[aria-current]')].map(x => x.dataset.tab));
+t('exact o filă are aria-current (profil)', JSON.stringify(await cur()) === '["profil"]', await cur());
+await p.focus('#tabs button[data-tab=profil]'); await p.keyboard.press('ArrowRight');
+t('ArrowRight mută focusul pe a doua filă', await p.evaluate(() => document.activeElement.dataset.tab) === 'cicluri');
+t('focusul nu schimbă fila activă', JSON.stringify(await cur()) === '["profil"]');
+await p.keyboard.press('Enter'); await p.waitForTimeout(200);
+t('Enter activează; aria-current urmărește', JSON.stringify(await cur()) === '["cicluri"]', await cur());
+await p.keyboard.press('End'); const last = await p.evaluate(() => document.activeElement.dataset.tab);
+t('End -> ultima filă', last === await p.evaluate(() => [...document.querySelectorAll('#tabs button[data-tab]')].pop().dataset.tab));
+await p.keyboard.press('ArrowRight'); t('înfășurare la început', await p.evaluate(() => document.activeElement.dataset.tab) === 'profil');
+await p.keyboard.press('ArrowLeft'); t('ArrowLeft de la prima -> ultima', await p.evaluate(() => document.activeElement.dataset.tab) === last);
+t('fără erori JS', errs.length === 0, errs);
+await b.close(); console.log(ok + ' ok, ' + bad + ' eșuate'); process.exit(bad ? 1 : 0);

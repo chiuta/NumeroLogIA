@@ -32,13 +32,13 @@
     "numerologia.pref.",
     "numerologia.saved_v1"
   ],
-  "sizeBytes": 1057318,
-  "sha256": "ec741cffd2dd7480a417a537d0d2bda85fc1c189d255f1a02370a7caf327c727",
+  "sizeBytes": 1058771,
+  "sha256": "18feae59549db9d142c194b98fd0a6df721af76a03643baa2fb2f185a30b4349",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "http: https:",
@@ -86,7 +86,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

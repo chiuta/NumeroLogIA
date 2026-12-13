@@ -1,5 +1,9 @@
 # Jurnal de modificări — NumeroLogIA
 
+## Nepublicat
+
+- Accesibilitate: filele au `aria-current="page"` și navigare cu ←/→/Home/End; test nou `tests/tabs-a11y.test.mjs`.
+
 ## 2.1.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de politica de securitate a paginii (hash rămas în urmă după relicențiere), deci aplicația nu pornea.
