@@ -32,13 +32,13 @@
     "numerologia.pref.",
     "numerologia.saved_v1"
   ],
-  "sizeBytes": 1088525,
-  "sha256": "022d3d11c7a1b8e49a7501b72c895c33a5453267644cb70a9e020376f7e727bf",
+  "sizeBytes": 1090963,
+  "sha256": "56a36e743a6fef9707baf71fcc081e4cc7f1794fea3c18c4a20773600b811a6d",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "http: https:",
